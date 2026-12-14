@@ -1,0 +1,7 @@
+allowBuilds:
+  esbuild: true
+  '@fortawesome/fontawesome-common-types': false
+  '@fortawesome/free-solid-svg-icons': false
+  prez-components: false
+  prez-lib: false
+  prez-ui: false
