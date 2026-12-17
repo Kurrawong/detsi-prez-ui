@@ -219,10 +219,10 @@ importers:
         specifier: ^1.4.0
         version: 1.4.0
       vue:
-        specifier: latest
+        specifier: ^3.5.47
         version: 3.5.47(typescript@5.9.3)
       vue-router:
-        specifier: latest
+        specifier: ^5.7.1
         version: 5.7.1(@vue/compiler-sfc@3.5.47)(esbuild@0.28.2)(rolldown@1.4.0)(rollup@4.70.2)(vite@8.4.2(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4))(vue@3.5.47(typescript@5.9.3))
     devDependencies:
       prez-ui:
