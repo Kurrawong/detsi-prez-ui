@@ -1,0 +1,46 @@
+@reference "./tailwind.css";
+
+/* other CSS for your theme goes here */
+
+.secondary-nav {
+  background-image: url("/bg.png");
+}
+
+/* .router-link-active {
+  @apply bg-white p-2 text-primary;
+} */
+
+.item-link.btn {
+  @apply hover:bg-primary;
+}
+
+a.item-link:not(.btn) {
+  @apply text-primary!;
+}
+
+a:not(.btn, .nav-btn) {
+  @apply text-primary!;
+}
+
+a.footer-link {
+  @apply text-white! font-sans! text-[10.7px]! font-[450]! tracking-tight!;
+}
+
+/* Footer separators between links (Tailwind 4 moved divide-x borders to the other side) */
+footer .divide-x > li {
+  border-inline-end-width: 0;
+}
+
+footer .divide-x > li:not(:first-child) {
+  border-inline-start-width: 1px;
+}
+
+/* Let property values wrap (Prez UI 4.2+ table cells don't wrap) */
+.item-table td:last-child {
+  @apply whitespace-normal;
+}
+
+/* SPARQL results table font size (Yasgui's own size rule no longer applies) */
+#yasgui .yasr .dt-container {
+  font-size: 0.9em;
+}
