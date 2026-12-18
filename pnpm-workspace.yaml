@@ -5,3 +5,13 @@ allowBuilds:
   prez-components: false
   prez-lib: false
   prez-ui: false
+minimumReleaseAgeExclude:
+  - prez-components@4.3.5
+  - prez-lib@4.3.5
+  - prez-ui@4.3.5
+overrides:
+  decode-uri-component@<=0.5.0: ^0.5.1
+  katex@>=0.11.0 <0.18.2: ^0.18.2
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  tar@<8.0.2: ^8.0.2
